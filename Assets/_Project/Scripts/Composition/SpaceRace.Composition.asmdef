@@ -1,0 +1,22 @@
+{
+    "name": "SpaceRace.Composition",
+    "rootNamespace": "SpaceRace.Composition",
+    "references": [
+        "SpaceRace.Core",
+        "SpaceRace.Gameplay",
+        "SpaceRace.Presentation",
+        "SpaceRace.UI",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
+
